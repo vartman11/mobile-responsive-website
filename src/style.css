@@ -1,0 +1,258 @@
+html {
+    font-size: 14px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1rem;
+}
+
+.navbar {
+    display: flex;
+    padding: 32px;
+    justify-content: space-between;
+    align-items:center;
+}
+
+.nav-name {
+    font-family: inter;
+    font-weight: bold;
+    color: #ffffff;
+    line-height: auto;
+    font-size: 2.09rem;
+}
+
+.navbar a {
+    display: none;
+}
+
+.nav-list {
+    size: 35px;
+
+}
+
+#content {
+    margin: 0px auto;
+    display: flex;
+    height: 429px;
+    width: 314px;
+    max-width: 600px;
+    margin-top: 303px;
+    flex-direction: column;
+}
+
+.title1 {
+    font-family: Libre Caslon Display;
+    font-weight: bold;
+    font-size: 50px;
+    line-height: auto;
+    color: #ffffff;
+    padding-top: 32px;
+}
+
+.desc {
+    font-family: inter;
+    font-size: 18px;
+    line-height: 168.5%;
+    font-weight: medium;
+    color: white;
+    padding-top: 32px;
+}
+
+#content a {
+    text-align: center;
+    text-decoration: none;
+    font-family: inter;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: auto;
+    color: white;
+    border: 3px solid white;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-top: 32px;
+    width: 153px;
+}
+
+
+#front-page {
+    background-image: url(artjumks-bg.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 917px;
+
+}
+
+.read-1,
+.read-2,
+.read-3 {
+    display: flex;
+    margin: 32px 32px;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.read-text {
+    margin-top: 105px;
+    margin-bottom: 65px;
+    font-family: inter;
+    font-weight: bold;
+    font-size: 24;
+    padding-left: 32px;
+}
+
+
+
+.date {
+    font-family: inter;
+    color: #b7b7b7;
+    font-weight: medium;
+    font-size: 13;
+    margin-top: 35px;
+    margin-left: 32px;
+    align-self: flex-start;
+}
+
+.card-1-desc {
+    margin-top: 35px;
+    width: 247px;
+    font-family: 'inter', sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+    color: #000000;
+}
+
+.read-more {
+    font-family: 'inter', sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    color: #d9852c;
+    align-self: flex-end;
+    margin-right: 32px;
+    margin-top: 32px;
+}
+
+@media screen and (min-width:1440px) {
+    html{
+        font-size:16px;
+    }
+    #front-page {
+        background-image: url(art-bg.svg);
+        height: 1024px;
+    }
+
+    #content {
+        margin-top: 175px;
+        margin-left: 72px;
+        display: flex;
+        height: 411px;
+        max-width: none;
+        width: 748px;
+        flex-direction: column;
+    }
+
+    .title1 {
+        font-size: 80px;
+    }
+
+    .desc {
+        width: 528px;
+    }
+
+    .read-text {
+        font-size: 40px;
+        padding-left: 72px;
+    }
+
+    #cards {
+        display: flex;
+
+    }
+
+
+    .read-1,
+    .read-2,
+    .read-3 {
+        display: flex;
+        margin: 0px;
+        width: 419px;
+        flex-direction: column;
+    }
+
+    .read-1 img,
+    .read-2 img,
+    .read-3 img {
+        width: 419px;
+        border-radius: 4px;
+
+    }
+
+    .read-1 {
+        padding-left: 65px;
+    }
+
+    .read-2 {
+        padding-left: 26px;
+        padding-right: 26px;
+    }
+
+    .read-3 {
+        padding-right: 65px;
+    }
+
+    .date {
+        font-size: 15px;
+        margin-top: 35px;
+        margin-left: 32px;
+        align-self: flex-start;
+    }
+
+    .card-1-desc {
+        width: 355px;
+        font-size: 25px;
+        color: #000000;
+    }
+
+    .read-more {
+        margin-bottom: 32px;
+    }
+
+    .nav-list {
+        display: none;
+    }
+
+    .nav-section {
+        width: 724px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height:35px;
+    }
+
+    .navbar a {
+        display: block;
+        text-decoration: none;
+        color: #efefef;
+        font-weight: 500;
+        font-family: inter;
+        font-size: 18px;
+        padding-top: 12px;
+        height:35px;
+
+    }
+
+    .get-start {
+        text-align: center;
+        font-family: inter;
+        line-height: auto;
+        border: 3px solid white;
+        border-radius: 8px;
+        width: 160px;
+    }
+
+
+}
