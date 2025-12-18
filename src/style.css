@@ -165,11 +165,12 @@ body {
 
     .read-text {
         font-size: 40px;
-        padding-left: 72px;
+        padding-left: 180px;
     }
 
     #cards {
         display: flex;
+        justify-content: center;
 
     }
 
@@ -254,5 +255,91 @@ body {
         width: 160px;
     }
 
+
+}
+
+@media screen and (min-width:840px ) and 
+(max-width:1440px){
+    #front-page {
+        background-image: url(art-bg.svg);
+        height: 1024px;
+    }
+    #content {
+        margin-top: 175px;
+        margin-left: 72px;
+        display: flex;
+        height: 411px;
+        max-width: none;
+        width: 748px;
+        flex-direction: column;
+    }
+    .title1 {
+        font-size: 60px;
+    }
+
+    .desc {
+        width: 400px;
+    }
+
+    .read-text {
+        font-size: 30px;
+        padding-left: 90px;
+    }
+
+    #cards {
+        display: flex;
+        justify-content: center;
+
+    }
+
+
+    .read-1,
+    .read-2,
+    .read-3 {
+        display: flex;
+        margin: 0px;
+        width:33.33%;
+        flex-direction: column;
+    }
+
+    .read-1 img,
+    .read-2 img,
+    .read-3 img {
+        width: 100%;
+        border-radius: 4px;
+
+    }
+
+    .read-1 {
+        padding-left: 40px;
+    }
+
+    .read-2 {
+        padding-left: 26px;
+        padding-right: 26px;
+    }
+
+    .read-3 {
+        padding-right: 40px;
+    }
+
+    .date {
+        font-size: 15px;
+        margin-top: 35px;
+        margin-left: 32px;
+        align-self: flex-start;
+    }
+
+    .card-1-desc {
+        width:60%;
+        font-size: 15px;
+        color: #000000;
+        align-self:flex-start;
+        padding-left:32px;
+    }
+
+    .read-more {
+        margin-bottom: 32px;
+    }
 
 }
